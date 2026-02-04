@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <title>For Nisha 🤍</title>
+  <style>
+    body {
+      background: linear-gradient(to bottom right, #ffe6eb, #fff);
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      max-width: 350px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+    h1 {
+      color: #e75480;
+    }
+    p {
+      color: #444;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    .name {
+      margin-top: 20px;
+      font-weight: bold;
+      color: #e75480;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Hi Nisha 🤍</h1>
+    <p>
+      আমি খুব বেশি বড় কথা বলতে পারি না,<br>
+      কিন্তু তোমার জন্য অনুভূতিটা একদম সত্যি।<br><br>
+
+      তোমার সাথে কথা বললেই মনটা শান্ত হয়ে যায়।<br>
+      আজ শুধু এটুকুই জানতে চাই—<br><br>
+
+      তুমি কি আমার জীবনে থাকতে চাও?
+    </p>
+    <div class="name">
+      — তোমার Turjo
+    </div>
+  </div>
+</body>
+</html>
